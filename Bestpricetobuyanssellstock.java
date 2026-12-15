@@ -17,7 +17,7 @@ class Solution {
 }
 public class Bestpricetobuyanssellstock {
     public static void main(String[] args) {
-        Solution solution = new Solution();
+        maximumcount solution = new maximumcount();
         int[] prices = {7, 1, 5, 3, 6, 4};
         int result = solution.maxProfit(prices);
         System.out.println("Maximum profit: " + result);
