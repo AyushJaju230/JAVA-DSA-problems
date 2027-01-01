@@ -14,6 +14,11 @@ class Solution {
         }
         return arr;
     }
+
+    public int calPoints(String[] operations) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'calPoints'");
+    }
 }
 public class createtargetarrayinthegivenorder {
     public static void main(String[] args) {

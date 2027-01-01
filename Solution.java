@@ -11,6 +11,10 @@ public class Solution {
         }
         return sum;
     }
+
+    int calPoints(String[] operations) {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }
 }
 class SumOfSquares {
     public static void main(String[] args) {
